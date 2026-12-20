@@ -4,4 +4,4 @@ resources:
   - configmap.yaml
   - postgres.yaml
   - deployment.yaml
-  - ingress.yamlk8s/base
+  - ingress.yaml
