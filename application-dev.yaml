@@ -1,0 +1,17 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: merchant-profile-dev
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/aar0njv/mpm-gitops.git
+    targetRevision: main
+    path: k8s/overlays/dev
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: merchant
+  syncPolicy:
+    syncOptions:
+      - CreateNamespace=true
