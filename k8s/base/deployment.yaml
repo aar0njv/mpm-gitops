@@ -18,7 +18,7 @@ metadata:
   name: merchant-profile-service
 
 spec:
-  replicas: 2
+  replicas: 3
   revisionHistoryLimit: 3
   selector:
     matchLabels:

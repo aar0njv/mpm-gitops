@@ -11,4 +11,4 @@ images:
 
 replicas:
   - name: merchant-profile-service
-    count: 3
+    count: 2
